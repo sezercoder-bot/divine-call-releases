@@ -1,0 +1,35 @@
+name: Publish Release Asset
+
+on:
+  push:
+    branches: [release-assets]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: release-assets
+
+      - name: Publish v0.1.0-demo Release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v0.1.0-demo
+          name: Divine Call — Demo / Erken Erişim (v0.1.0)
+          body: |
+            ## Divine Call — Oynanabilir Demo (Erken Erişim)
+
+            `DivineCall-Windows.zip` dosyasını indirip klasöre çıkarttıktan sonra içindeki **`DivineCall.exe`** (veya yerel sunucuyla birlikte başlatmak için **`Oyna.cmd`**) dosyasından oyunu doğrudan başlatabilirsiniz.
+
+            > **Not:** Oyun aktif geliştirme (Erken Erişim) aşamasındadır. **Çok oyunculu (multiplayer) modu henüz test edilmemiştir.** Yorumlarınıza göre oyunu geliştirmeye devam edeceğiz.
+
+            ### Geri Bildirim & İletişim
+            Görüş, hata bildirimi ve önerileriniz için:
+            - **E-posta:** sezerumut83@gmail.com
+            - **Sosyal Medya:** _(Yakında eklenecek)_
+          files: DivineCall-Windows.zip
