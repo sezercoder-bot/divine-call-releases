@@ -78,6 +78,44 @@ Kendi hanedanını ve devletini seç, ordunu kur, ticaret konvoylarını yönet,
 
 ---
 
+## Sistem Gereksinimleri
+
+| Bileşen | Minimum | Önerilen |
+|---|---|---|
+| **İşletim Sistemi** | Windows 10 (64-bit / x64) | Windows 10 / 11 (64-bit / x64) |
+| **İşlemci (CPU)** | Çift çekirdekli 64-bit (2.0 GHz+) | Dört çekirdekli 64-bit (2.5 GHz+) |
+| **Bellek (RAM)** | 4 GB | 8 GB |
+| **Ekran Kartı (GPU)** | OpenGL 3.3 uyumlu (Godot 4 GL Compatibility) | OpenGL 3.3+ destekli harici/tümleşik GPU |
+| **Çözünürlük** | 1280×720 (720p) | 1920×1080 (1080p) |
+| **Depolama** | 300 MB boş disk alanı (~74 MB indirme) | 500 MB+ SSD |
+| **Ek Bağımlılık** | Yok (yerel sunucu ve çalışma zamanı paket içindedir) | — |
+
+---
+
+## SHA-256 Bütünlük Doğrulaması
+
+İndirdiğiniz `DivineCall-Windows.zip` arşivinin bozulmadığını ve resmi sürümle birebir eşleştiğini doğrulamak için SHA-256 özetini kontrol edebilirsiniz.
+
+### Güncel Sürüm (`v0.1.1-demo`)
+- **Dosya:** `DivineCall-Windows.zip` (`77.036.108` bayt)
+- **SHA-256:** `c856d42e737ddd8b4f5adbad80c76e73d75b010e450b44f548c42a373242a11f`
+
+*(Her sürümün güncel SHA-256 özeti ayrıca GitHub Releases sayfasındaki ilgili dosya satırında **Digest** alanında da gösterilir.)*
+
+### Windows PowerShell ile Doğrulama
+```powershell
+Get-FileHash .\DivineCall-Windows.zip -Algorithm SHA256
+```
+
+### Komut İstemi (CMD) ile Doğrulama
+```cmd
+certutil -hashfile DivineCall-Windows.zip SHA256
+```
+
+Çıktıdaki 64 karakterlik özet değerinin (büyük/küçük harf fark etmeksizin) yukarıdaki veya ilgili sürüm sayfasındaki SHA-256 değeriyle eşleştiğini doğrulayın.
+
+---
+
 ## Geri Bildirim & İletişim
 
 Görüş, hata bildirimi ve önerileriniz bizim için çok değerli:
