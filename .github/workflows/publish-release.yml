@@ -16,15 +16,20 @@ jobs:
         with:
           ref: release-assets
 
-      - name: Publish v0.1.0-demo Release
+      - name: Publish v0.1.1-demo Release
         uses: softprops/action-gh-release@v2
         with:
-          tag_name: v0.1.0-demo
-          name: Divine Call — Demo / Erken Erişim (v0.1.0)
+          tag_name: v0.1.1-demo
+          name: Divine Call — Demo / Erken Erişim (v0.1.1)
           body: |
-            ## Divine Call — Oynanabilir Demo (Erken Erişim)
+            ## Divine Call — Oynanabilir Demo (Erken Erişim — v0.1.1)
 
             `DivineCall-Windows.zip` dosyasını indirip klasöre çıkarttıktan sonra içindeki **`DivineCall.exe`** (veya yerel sunucuyla birlikte başlatmak için **`Oyna.cmd`**) dosyasından oyunu doğrudan başlatabilirsiniz.
+
+            ### Bu Sürümdeki Yenilikler (v0.1.1)
+            - Aktif savaşların oyuncu durumuna (`player_state`) ve barış masasına anlık yansıtılması.
+            - Krallık verileri, varisler, leydiler ve birim katalogları güncellemeleri.
+            - DeepAI istemci altyapısı ve sunucu/isyan denge iyileştirmeleri.
 
             > **Not:** Oyun aktif geliştirme (Erken Erişim) aşamasındadır. **Çok oyunculu (multiplayer) modu henüz test edilmemiştir.** Yorumlarınıza göre oyunu geliştirmeye devam edeceğiz.
 
