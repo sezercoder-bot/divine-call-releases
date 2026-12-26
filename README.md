@@ -8,6 +8,9 @@
     <a href="https://github.com/sezercoder-bot/divine-call-releases/releases/latest">
       <img src="https://img.shields.io/badge/İndir-Windows%20Demo%20(.zip%20/%20.exe)-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="İndir Windows Demo" />
     </a>
+    <a href="https://www.instagram.com/turanic_interactive/">
+      <img src="https://img.shields.io/badge/Instagram-@turanic__interactive-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram @turanic_interactive" />
+    </a>
     <img src="https://img.shields.io/badge/Durum-Erken%20Erişim%20Demo-orange?style=for-the-badge" alt="Erken Erişim Demo" />
     <img src="https://img.shields.io/badge/Platform-Windows%20x64-informational?style=for-the-badge" alt="Windows x64" />
   </p>
@@ -78,5 +81,4 @@ Kendi hanedanını ve devletini seç, ordunu kur, ticaret konvoylarını yönet,
 ## Geri Bildirim & İletişim
 
 Görüş, hata bildirimi ve önerileriniz bizim için çok değerli:
-- **E-posta:** `sezerumut83@gmail.com`
-- **Sosyal Medya:** _(Yakında eklenecek)_
+- **Instagram:** [@turanic_interactive](https://www.instagram.com/turanic_interactive/)
